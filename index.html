@@ -3,136 +3,188 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Brixham Fish Takeaway and Restaurant homepage concept for visitor-focused cafe and restaurant discovery in Brixham.">
-    <title>Brixham Fish Takeaway and Restaurant | Brixham</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%232f6f73'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-size='34' font-family='Georgia' fill='white'%3EB%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <meta name="description" content="Brixham Fish Restaurant & Takeaway on The Quay in Brixham, serving traditional fish and chips, harbour-view restaurant plates, takeaway boxes, and local drinks.">
+    <meta property="og:title" content="Brixham Fish Restaurant & Takeaway">
+    <meta property="og:description" content="Traditional fish and chips on Brixham harbourside at 22 The Quay.">
+    <meta property="og:image" content="https://vyvyc.github.io/Brixham-Fish-Takeaway/assets/brixham-fish-hero.jpg">
+    <title>Brixham Fish Restaurant & Takeaway | 22 The Quay</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2f35'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' font-size='34' font-family='Georgia' fill='%23f8f0dc'%3EB%3C/text%3E%3C/svg%3E">
+    <link rel="preload" href="assets/brixham-fish-hero.jpg" as="image">
+    <link rel="stylesheet" href="styles.css?v=20260708-real-site">
+    <script src="script.js?v=20260708-real-site" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
+
     <header class="site-header">
-      <a class="brand" href="#home" aria-label="Brixham Fish Takeaway and Restaurant home">
+      <a class="brand" href="#home" aria-label="Brixham Fish Restaurant & Takeaway home">
         <span class="brand-mark">B</span>
         <span>
-          <span class="brand-kicker">fish takeaway/restaurant</span>
-          <span class="brand-name">Brixham Fish Takeaway and Restaurant</span>
+          <span class="brand-kicker">22 The Quay · Brixham</span>
+          <span class="brand-name">Brixham Fish Restaurant & Takeaway</span>
         </span>
       </a>
       <nav aria-label="Primary navigation">
-        <a href="#home" aria-current="page">Home</a>
-        <a href="#menu">What to show</a>
+        <a href="#home" aria-current="page">The Quay</a>
+        <a href="#food">Food</a>
+        <a href="#harbour">Harbour</a>
         <a href="#visit">Visit</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
 
     <main id="main">
-      <section class="hero" id="home">
-        <div class="hero-photo" aria-hidden="true">
-          <div class="visual-card visual-card-main">
-            <span>Brixham</span>
-            <strong>Brixham Fish Takeaway and Restaurant</strong>
-          </div>
-          <div class="visual-card visual-card-side">
-            <span>Menu</span>
-            <strong>fish takeaway/restaurant</strong>
-          </div>
-        </div>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/brixham-fish-hero.jpg" alt="Brixham Fish and Chips sign overlooking Brixham harbour" width="700" height="423">
         <div class="hero-copy">
-          <p class="eyebrow">Brixham · visitor-ready concept</p>
-          <h1>Harbour fish, hot chips, and simple seaside plates.</h1>
-          <p>A focused one-page concept for Brixham Fish Takeaway and Restaurant, built around what visitors need first: what it is, why to stop, where to go, and how to check the latest details.</p>
+          <p class="eyebrow">Brixham harbour · traditional fish and chips</p>
+          <h1 id="hero-title">Freshly cooked fish and chips on The Quay.</h1>
+          <p>
+            A harbourside takeaway and first-floor restaurant known locally as Garry's, with homemade chips,
+            fresh mushy peas, and plates served above Brixham's working harbour.
+          </p>
           <div class="hero-actions">
-            <a class="button primary" href="#visit">Plan a visit</a>
-            <a class="button secondary" href="mailto:garrycallaway94@gmail.com">Email the team</a>
+            <a class="button primary" href="#food">See the food</a>
+            <a class="button secondary" href="#visit">Get directions</a>
           </div>
         </div>
-        <aside class="proof-panel" aria-label="Concept focus">
-          <span>Concept focus</span>
-          <strong>Use harbour/fresh local fish angle</strong>
+        <aside class="hero-strip" aria-label="Quick visit details">
+          <a href="#visit"><span>Address</span><strong>22 The Quay, Brixham TQ5 8AW</strong></a>
+          <a href="#food"><span>Known for</span><strong>Cod, haddock, handmade chips and mushy peas</strong></a>
+          <a href="#harbour"><span>Upstairs</span><strong>90-seat licensed restaurant with harbour views</strong></a>
+          <a href="https://www.brixhamfishrestaurant.com/" target="_blank" rel="noopener"><span>Official</span><strong>Menus and latest seasonal hours</strong></a>
         </aside>
       </section>
 
-      <section class="intro section-shell">
-        <div>
-          <p class="eyebrow">Why this first screen</p>
-          <h2>A sharper online welcome for people choosing where to stop today.</h2>
+      <section class="story section-shell" aria-labelledby="story-title">
+        <div class="story-copy">
+          <p class="eyebrow">Since 2004</p>
+          <h2 id="story-title">A simple promise: good-value fish and chips in the middle of Brixham.</h2>
+          <p>
+            Julie and Garry took over the restaurant in 2004 with the aim of offering proper traditional fish
+            and chips in a tourist location while treating everyone like a local. Potatoes are peeled and cut in
+            house, and the mushy peas are made fresh daily.
+          </p>
         </div>
-        <p>
-          This demo is built for a small independent business that needs the essentials to work quickly on mobile:
-          a strong first image, a clear reason to visit, visible contact details, and enough local context to help
-          tourists decide without digging through directories.
-        </p>
+        <figure class="story-photo">
+          <img src="assets/brixham-fish-restaurant.png" alt="A plate of battered fish, chips, mushy peas, tartare sauce, and lemon" width="700" height="423">
+        </figure>
       </section>
 
-      <section class="menu section-shell" id="menu">
-        <div class="section-heading">
-          <p class="eyebrow">Home page content</p>
-          <h2>Lead with the details that make Brixham Fish Takeaway and Restaurant easier to choose.</h2>
-        </div>
-        <div class="feature-grid">
-          <article>
-            <span>01</span>
-            <h3>Food and drink first</h3>
-            <p>Use a compact menu preview, real product photos, and daily or seasonal notes instead of making visitors hunt on social media.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Local proof</h3>
-            <p>Make the Brixham setting part of the story, with directions, nearby landmarks, and a clear mobile map prompt.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Quick contact</h3>
-            <p>Keep the public email, latest channels, and opening caveats visible so the page feels useful rather than decorative.</p>
-          </article>
+      <section class="food" id="food" aria-labelledby="food-title">
+        <div class="section-shell">
+          <div class="section-heading">
+            <p class="eyebrow">Food first</p>
+            <h2 id="food-title">Takeaway boxes, restaurant plates, and a compact menu that visitors can read quickly.</h2>
+          </div>
+
+          <div class="food-layout">
+            <figure class="takeaway-photo">
+              <img src="assets/brixham-fish-dish.jpg" alt="Takeaway fish and chips box held in front of Brixham harbour" width="700" height="423">
+            </figure>
+
+            <div class="menu-board" aria-label="Menu highlights from the official website">
+              <article>
+                <span>Restaurant special</span>
+                <h3>Cod or haddock and chips with homemade mushy or garden peas.</h3>
+                <p>Official menu examples list cod, haddock, kids meals, and restaurant drinks, with full menus linked from the business website.</p>
+              </article>
+              <article>
+                <span>Takeaway rhythm</span>
+                <h3>Fish and chips for the harbour wall, ferry queue, or South West Coast Path.</h3>
+                <p>Takeaway starts from 11.30am in season, with later closing during school holidays and peak periods.</p>
+              </article>
+              <article>
+                <span>Local drinks</span>
+                <h3>Licensed restaurant, cider, beers, spirits, coffee, and local options.</h3>
+                <p>The restaurant notes local drinks including Brixham Gin and ciders, plus freshly ground Lavazza coffee.</p>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="visit" id="visit">
+      <section class="harbour section-shell" id="harbour" aria-labelledby="harbour-title">
+        <figure class="harbour-photo">
+          <img src="assets/brixham-fish-harbour.png" alt="View over Brixham harbour from inside the restaurant windows" width="700" height="423">
+        </figure>
+        <div class="harbour-copy">
+          <p class="eyebrow">Harbour view restaurant</p>
+          <h2 id="harbour-title">Sit upstairs and watch the port move while lunch is cooked to order.</h2>
+          <p>
+            The first-floor licensed restaurant seats around 90 guests and looks over the historic harbour,
+            with views toward the Golden Hind, ferry boats, and fishing activity. It is also listed as dog friendly
+            and useful for day trippers, hikers, and walkers.
+          </p>
+          <dl class="fact-list">
+            <div><dt>Service</dt><dd>Takeaway, cafe, and harbour-view restaurant</dd></div>
+            <div><dt>Season</dt><dd>Official site notes Easter to late October trading</dd></div>
+            <div><dt>Owner</dt><dd>Garry has more than 25 years of frying experience</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="visit" id="visit" aria-labelledby="visit-title">
         <div class="section-shell visit-grid">
-          <div>
-            <p class="eyebrow">Visit signal</p>
-            <h2>Brixham Fish Takeaway and Restaurant should be findable before a visitor reaches the street.</h2>
-            <ul class="visit-list">
-              <li>fresh seafood positioning</li>
-              <li>menu clarity for visitors</li>
-              <li>Google Maps-ready visit details</li>
-            </ul>
+          <div class="visit-copy">
+            <p class="eyebrow">Find it on the harbourside</p>
+            <h2 id="visit-title">Look for 22 The Quay, close to the boats, ferry kiosks, and harbour walk.</h2>
+            <p>
+              The business is listed at 22 The Quay, Brixham, Devon, TQ5 8AW. Check the official site before a special trip,
+              because opening is seasonal and extended during peak periods.
+            </p>
+            <div class="visit-actions">
+              <a class="button primary" href="https://www.google.com/maps/search/?api=1&amp;query=50.3973883%2C-3.5129176" target="_blank" rel="noopener">Open Google Maps</a>
+              <a class="button secondary light" href="https://www.brixhamfishrestaurant.com/" target="_blank" rel="noopener">Official website</a>
+            </div>
           </div>
-          <div class="map-card">
-            <span>Brixham Devon</span>
-            <strong>Brixham Fish Takeaway and Restaurant</strong>
-            <p>Replace this concept panel with a live Google map, fresh exterior photo, and current opening hours once the business confirms final details.</p>
-          </div>
+
+          <figure class="map-card">
+            <div class="map-embed">
+              <img src="assets/brixham-fish-harbour.png" alt="" aria-hidden="true" width="700" height="423">
+              <div class="map-fallback-label" aria-hidden="true">
+                <span>22 The Quay</span>
+                <strong>Brixham harbour</strong>
+              </div>
+              <iframe
+                title="Interactive Google map preview for Brixham Fish Restaurant and Takeaway"
+                src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m12!1m8!1m3!1d2553.1610206042033!2d-3.5129176!3d50.3973883!3m2!1i1024!2i768!4f13.1!2m1!1s50.3973883,-3.5129176!6i17"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <figcaption>
+              Drag or zoom the map to preview the harbour.
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=50.3973883%2C-3.5129176" target="_blank" rel="noopener">Open in Google Maps</a>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      <section class="audit section-shell">
+      <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
         <div>
-          <p class="eyebrow">Observed opportunity</p>
-          <h2>The current online presence leaves value on the table.</h2>
+          <p class="eyebrow">Before you go</p>
+          <h2 id="contact-title">Use the official menus and contact channel for live details.</h2>
+          <p>
+            The site is designed around visitor decisions: food, view, address, season, and a direct route to the
+            business for current menus, booking, and opening updates.
+          </p>
         </div>
-        <p>no clear modern owned site found from listing</p>
-      </section>
-
-      <section class="contact" id="contact">
-        <div class="section-shell contact-inner">
-          <div>
-            <p class="eyebrow">Demo handoff</p>
-            <h2>Built as a starting point for a practical EUR 1000 website upgrade.</h2>
-            <p>High: harbour seafood restaurant with strong tourist search intent</p>
-          </div>
-          <a class="button primary" href="mailto:garrycallaway94@gmail.com">garrycallaway94@gmail.com</a>
+        <div class="contact-card">
+          <img src="assets/brixham-fish-plate.jpg" alt="Chilled Ashridge cider bottles on the restaurant counter" width="700" height="423">
+          <a class="button primary" href="mailto:garrycallaway94@gmail.com">Email the team</a>
         </div>
       </section>
     </main>
 
     <footer>
       <div class="section-shell footer-inner">
-        <span>Brixham Fish Takeaway and Restaurant</span>
-        <a href="https://www.englishriviera.co.uk/food-and-drink/by-location/brixham/1000?p=2" target="_blank" rel="noopener">Research source</a>
+        <span>Brixham Fish Restaurant & Takeaway</span>
+        <nav aria-label="Footer links">
+          <a href="https://www.brixhamfishrestaurant.com/" target="_blank" rel="noopener">Official site</a>
+          <a href="https://www.englishriviera.co.uk/food-and-drink/brixham-fish-restaurant-and-takeaway-p2161453" target="_blank" rel="noopener">English Riviera</a>
+          <a href="research/SOURCES.md">Sources</a>
+        </nav>
       </div>
     </footer>
   </body>
